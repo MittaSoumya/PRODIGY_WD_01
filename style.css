@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background-color: rgba(0,0,0,0.3); /* slightly visible */
+    padding: 15px;
+    transition: 0.3s;
+}
+
+/* After scroll */
+nav.scrolled {
+    background-color: black;
+}
+
+/* Menu */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+/* Hover */
+nav ul li a:hover {
+    color: yellow;
+}
+
+/* Content */
+.content {
+    height: 2000px;
+    padding-top: 100px;
+    text-align: center;
+}
